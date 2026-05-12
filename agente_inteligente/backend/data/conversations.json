@@ -1,0 +1,122 @@
+{
+  "conversations": [
+    {
+      "id": "624ba632-4940-43b3-89f7-cc79925b7847",
+      "title": "Conversación 624ba632",
+      "created_at": "2026-05-12T16:49:35.871567",
+      "updated_at": "2026-05-12T16:49:35.873568",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hola, ¿quién eres?",
+          "timestamp": "2026-05-12T16:49:35.873568"
+        }
+      ]
+    },
+    {
+      "id": "10e5e190-b509-4c1a-b011-dc6d61e64879",
+      "title": "Conversación 10e5e190",
+      "created_at": "2026-05-12T16:50:27.901819",
+      "updated_at": "2026-05-12T16:50:27.905821",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hola, ¿quién eres?",
+          "timestamp": "2026-05-12T16:50:27.905821"
+        }
+      ]
+    },
+    {
+      "id": "f0c01a02-dfef-4836-8bff-02f455277a20",
+      "title": "Conversación f0c01a02",
+      "created_at": "2026-05-12T16:51:33.208483",
+      "updated_at": "2026-05-12T16:51:33.210488",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hola, ¿quién eres?",
+          "timestamp": "2026-05-12T16:51:33.210488"
+        }
+      ]
+    },
+    {
+      "id": "f641de78-ce9c-4448-a2c9-a16c441101ad",
+      "title": "Conversación f641de78",
+      "created_at": "2026-05-12T16:53:18.632488",
+      "updated_at": "2026-05-12T16:53:18.636483",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hola, ¿quién eres?",
+          "timestamp": "2026-05-12T16:53:18.636483"
+        }
+      ]
+    },
+    {
+      "id": "071c2f4b-6587-425d-bb42-55fd6ed969ce",
+      "title": "Conversación 071c2f4b",
+      "created_at": "2026-05-12T16:54:29.008031",
+      "updated_at": "2026-05-12T16:54:31.978567",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hola, ¿quién eres?",
+          "timestamp": "2026-05-12T16:54:29.009952"
+        },
+        {
+          "role": "bot",
+          "content": "¡Hola!\n\nSoy un modelo de lenguaje grande, entrenado por Google. Estoy aquí para ayudarte con información, responder preguntas, generar textos y mucho más.\n\n¿En qué puedo asistirte hoy?",
+          "timestamp": "2026-05-12T16:54:31.978567"
+        }
+      ]
+    },
+    {
+      "id": "351e62d5-4729-419f-aab2-7f1e57ca4811",
+      "title": "Conversación 351e62d5",
+      "created_at": "2026-05-12T16:54:57.629414",
+      "updated_at": "2026-05-12T16:58:02.522685",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hola pepe",
+          "timestamp": "2026-05-12T16:54:57.632425"
+        },
+        {
+          "role": "bot",
+          "content": "¡Hola!\n\nGracias por el saludo, pero no tengo un nombre personal como Pepe. Soy un modelo de lenguaje grande, entrenado por Google.\n\n¿En qué puedo ayudarte hoy?",
+          "timestamp": "2026-05-12T16:55:00.654982"
+        },
+        {
+          "role": "user",
+          "content": "hola",
+          "timestamp": "2026-05-12T16:57:03.422295"
+        },
+        {
+          "role": "bot",
+          "content": "¡Hola! ¿En qué puedo ayudarte hoy?",
+          "timestamp": "2026-05-12T16:57:04.585159"
+        },
+        {
+          "role": "user",
+          "content": "puedes generarme una pagina web con html",
+          "timestamp": "2026-05-12T16:57:28.180064"
+        },
+        {
+          "role": "bot",
+          "content": "¡Claro que sí! Con gusto te generaré una página web básica con HTML y un poco de CSS para que tenga un aspecto decente.\n\nEsta página tendrá una estructura común: un encabezado, una sección principal (hero), secciones de \"Sobre Nosotros\", \"Nuestros Servicios\", \"Contacto\" y un pie de página.\n\nPara que funcione, necesitarás dos archivos:\n1.",
+          "timestamp": "2026-05-12T16:57:37.506413"
+        },
+        {
+          "role": "user",
+          "content": "pero dame el codigo completo",
+          "timestamp": "2026-05-12T16:57:53.611792"
+        },
+        {
+          "role": "bot",
+          "content": "¡Entendido! Aquí tienes el código completo para una página web básica, dividida en dos archivos: `index.html` para la estructura y contenido, y `style.css` para los estilos.\n\n**¿Por qué dos archivos?** Es la forma estándar y más limpia de trabajar en desarrollo web. HTML se encarga del contenido y la estructura, mientras que CSS se encarga de cómo se ve ese contenido. Esto hace que tu código sea más fácil de leer, mantener y escalar.\n\n---\n\n### **1. Archivo `index.html`**\n\nCrea un archivo llamado `index.html` y pega el siguiente código en él:\n\n```html\n<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Mi Página Web Profesional</title>\n    <!-- Enlaza tu archivo CSS aquí -->\n    <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n    <header>\n        <div class=\"container\">\n            <h1>Mi Empresa</h1>\n            <nav>\n                <ul>\n                    <li><a href=\"#hero\">Inicio</a></li>\n                    <li><a href=\"#about\">Nosotros</a></li>\n                    <li><a href=\"#services\">Servicios</a></li>\n                    <li><a href=\"#contact\">Contacto</a></li>\n                </ul>\n            </nav>\n        </div>\n    </header>\n\n    <main>\n        <section id=\"hero\">\n            <div class=\"container\">\n                <h2>Soluciones Innovadoras para tu Negocio</h2>\n                <p>Transformamos tus ideas en realidad digital con pasión y experiencia.</p>\n                <a href=\"#contact\" class=\"button\">¡Contáctanos Ahora!</a>\n            </div>\n        </section>\n\n        <section id=\"about\" class=\"container\">\n            <h2>Sobre Nosotros</h2>\n            <p>Somos un equipo de profesionales dedicados a ofrecer servicios web de alta calidad. Con años de experiencia en desarrollo, diseño y marketing digital, nuestro objetivo es ayudarte a alcanzar tus metas en línea.</p>\n            <p>Creemos en la transparencia, la comunicación y la entrega de resultados excepcionales que superen las expectativas de nuestros clientes.</p>\n        </section>\n\n        <section id=\"services\" class=\"container\">\n            <h2>Nuestros Servicios</h2>\n            <div class=\"services-grid\">\n                <div class=\"service-item\">\n                    <h3>Desarrollo Web</h3>\n                    <p>Creamos sitios web modernos, responsivos y optimizados para el rendimiento, desde blogs personales hasta plataformas de comercio electrónico complejas.</p>\n                </div>\n                <div class=\"service-item\">\n                    <h3>Diseño UX/UI</h3>\n                    <p>Diseñamos experiencias de usuario intuitivas y atractivas, asegurando que tu sitio no solo se vea bien, sino que también sea fácil de usar.</p>\n                </div>\n                <div class=\"service-item\">\n                    <h3>Marketing Digital</h3>\n                    <p>Estrategias de SEO, SEM y redes sociales para aumentar tu visibilidad en línea y atraer a tu público objetivo.</p>\n                </div>\n                <div class=\"service-item\">\n                    <h3>Consultoría Tecnológica</h3>\n                    <p>Te asesoramos en las mejores prácticas y tecnologías para que tu negocio esté siempre a la vanguardia digital",
+          "timestamp": "2026-05-12T16:58:02.522685"
+        }
+      ]
+    }
+  ]
+}
